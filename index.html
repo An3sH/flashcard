@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FlashCard – how to use it</title>
+<meta name="claude:search" content="A visual user guide for the FlashCard Android app. It shows, with screenshots and short GIFs, how to create cards, import files, study with options or flip cards, listen with auto play, read progress charts, and change themes. Also known as a flashcard app tutorial or quick-start guide.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+:root{--bg:#eef5f4;--ink:#10222a;--mute:#4a6168;--teal:#0b6574;--amber:#c97a00;--card:#fff;--line:#c9dcdc;--soft:#dcebea;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1a20;--ink:#e6f0ef;--mute:#9db5b9;--teal:#5cc3d3;--amber:#f2a21a;--card:#14272f;--line:#254049;--soft:#193039}}
+:root[data-theme="dark"]{--bg:#0d1a20;--ink:#e6f0ef;--mute:#9db5b9;--teal:#5cc3d3;--amber:#f2a21a;--card:#14272f;--line:#254049;--soft:#193039}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Atkinson Hyperlegible",system-ui,sans-serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,6vw,4rem);font-weight:700}
+h2{font-size:clamp(1.7rem,3.5vw,2.3rem);font-weight:700}
+h3{font-size:1.15rem;font-weight:700}
+p{margin:0 0 1em;max-width:60ch}
+a{color:var(--teal)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 20px;display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center;font-size:.95rem}
+nav b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.1rem;margin-right:auto}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover,nav a:focus-visible{color:var(--teal);text-decoration:underline}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+section,header{max-width:1040px;margin:0 auto;padding:56px 20px}
+header{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding-top:48px}
+.lead{font-size:1.2rem;color:var(--mute)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;border-top:1px solid var(--line)}
+.row.flip .media{order:-1}
+.media{display:flex;gap:16px;justify-content:center;align-items:flex-start;flex-wrap:wrap}
+figure{margin:0;text-align:center}
+figcaption{font-size:.85rem;color:var(--mute);margin-top:8px;max-width:240px;margin-inline:auto}
+.phone{display:block;width:100%;height:auto;max-width:250px;border:6px solid var(--ink);border-radius:26px;background:var(--card)}
+.big .phone{max-width:290px}
+ol.quick{list-style:none;counter-reset:s;padding:0;margin:24px 0 0;display:grid;gap:10px}
+ol.quick li{counter-increment:s;display:flex;gap:12px;align-items:baseline}
+ol.quick li::before{content:counter(s);font:700 1rem "Bricolage Grotesque",sans-serif;background:var(--teal);color:var(--bg);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;flex:none;transform:translateY(4px)}
+ul.t{padding-left:1.1em;margin:0 0 1em}ul.t li{margin-bottom:.4em;max-width:58ch}
+.tip{background:var(--soft);border-left:4px solid var(--amber);padding:12px 16px;border-radius:0 10px 10px 0;max-width:58ch}
+.chip{display:inline-block;padding:1px 9px;border-radius:99px;font-weight:700;font-size:.9rem}
+.ok{background:#1f7a3d;color:#fff}.no{background:#b3261e;color:#fff}
+code{background:var(--soft);padding:1px 6px;border-radius:5px;font-size:.92em}
+footer{max-width:1040px;margin:0 auto;padding:32px 20px 64px;border-top:1px solid var(--line);color:var(--mute);font-size:.95rem}
+@media (max-width:760px){header,.row{grid-template-columns:1fr;gap:24px}.row.flip .media{order:0}section,header{padding:40px 18px}}
+</style>
+</head>
+<body>
+<nav aria-label="Guide sections"><b>FlashCard</b><a href="#make">Make cards</a><a href="#import">Import</a><a href="#multi">Multi-answer</a><a href="#study">Study</a><a href="#listen">Listen</a><a href="#progress">Progress</a><a href="#look">Themes</a><a href="#premium">Premium</a><a href="#share">Save</a></nav>
+
+<header>
+<div>
+<h1>Learn from your own cards</h1>
+<p class="lead">FlashCard turns your questions and notes into a quiz you can tap through, listen to, and track. Everything stays on your phone.</p>
+<ol class="quick">
+<li><span>Make a file in <b>Create Cards</b>, or import one.</span></li>
+<li><span>Open <b>Study</b> and pick your file.</span></li>
+<li><span>Tap an answer, or tap the card to flip it.</span></li>
+<li><span>Check <b>Progress</b> to see what to repeat.</span></li>
+</ol>
+</div>
+<div class="media big"><figure><img class="phone" src="assets/g_study.gif" width="300" height="661" alt="Studying a 20-question quiz: tapping answers turns the progress bar green or red"><figcaption>Studying a quiz: each answer colours the progress bar.</figcaption></figure></div>
+</header>
+
+<section class="row" id="make">
+<div>
+<h2>Make your own cards</h2>
+<p>Open <b>Create Cards</b> and tap <b>+</b> to start a new file. Give it a name, then fill in an entry:</p>
+<ul class="t">
+<li><b>Question</b> and <b>Answer</b> are the essentials.</li>
+<li><b>Add options</b> turns the card into multiple choice. Add as many as you need.</li>
+<li><b>Explanation</b> is shown after you answer.</li>
+<li><b>Add entry</b> adds the next card. Use <b>Go to question</b> to jump around a long file.</li>
+</ul>
+<p>Tap <b>Save</b> when you finish.</p>
+<p class="tip">Leave out the options and you get a plain question and answer card instead. You flip it and tell the app if you knew it.</p>
+</div>
+<div class="media">
+<figure><img class="phone" src="assets/g_create.gif" width="300" height="661" alt="Typing a question, adding four options, an answer and an explanation"><figcaption>Writing a card with four options.</figcaption></figure>
+<figure><img class="phone" src="assets/create_form.jpg" width="340" height="749" alt="Entry form with options, answer and explanation"><figcaption>Options, answer and explanation.</figcaption></figure>
+</div>
+</section>
+
+<section class="row flip" id="multi"><div><h2>Questions with more than one right answer</h2><p>Some questions have two or more correct options, such as “Which ports does FTP use?”.</p><h3>Make one</h3><ul class="t"><li>Open the entry and turn on <b>Multiple answers</b>, next to Options.</li><li>A <b>Correct answers</b> list appears. Pick each right option, and use <b>Add answer</b> for more.</li></ul><h3>Study one</h3><ul class="t"><li>The card says <b>Select all that apply</b>.</li><li>Tap every option you think is right. Each one shows <b>✓ Selected</b>.</li><li>Tap <b>Check answer</b>. It stays grey until you choose something. Right options turn green, wrong ones red.</li></ul></div><div class="media"><figure><img class="phone" src="assets/g_multi_create.gif" width="260" height="578" alt="Switching on Multiple answers and adding correct answers" loading="lazy"><figcaption>Turning on Multiple answers.</figcaption></figure><figure><img class="phone" src="assets/g_multi_study.gif" width="260" height="578" alt="Selecting two options and checking the answer" loading="lazy"><figcaption>Answering a select-all card.</figcaption></figure><figure><img class="phone" src="assets/multi_create.jpg" width="340" height="756" alt="Entry with a Correct answers list" loading="lazy"><figcaption>Correct answers list.</figcaption></figure><figure><img class="phone" src="assets/multi_study.jpg" width="340" height="756" alt="Study card with two options selected" loading="lazy"><figcaption>Selected options.</figcaption></figure></div></section>
+<section class="row" id="jump"><div><h2>Move around big files</h2><p>A file can have hundreds of cards. In the editor, tap <b>Go to question</b> at the top, type a number (for example 1 to 120) and tap <b>Go</b>. The counter next to it, such as “10 of 120”, shows where you are.</p><p>The up and down arrows beside it step one entry at a time. Entries each have a bin icon to delete them.</p></div><div class="media"><figure><img class="phone" src="assets/g_goto.gif" width="260" height="578" alt="Typing a question number in the Go to question box" loading="lazy"><figcaption>Jump to question 50.</figcaption></figure><figure><img class="phone" src="assets/goto.jpg" width="340" height="756" alt="Go to question box" loading="lazy"><figcaption>The Go to question box.</figcaption></figure></div></section>
+<section class="row flip" id="import">
+<div>
+<h2>Import what you already have</h2>
+<p>On <b>Create Cards</b>, tap the round <b>+</b> button. A menu opens:</p><ul class="t"><li><b>New entry</b> starts a blank file.</li><li><b>Import a file</b> adds one file.</li><li><b>Import multiple files</b> adds several at once.</li><li><b>Import question &amp; answers (no options)</b> is for plain Q&amp;A files.</li></ul><p>Your phone’s file picker opens, so choose the file. FlashCard reads:</p>
+<ul class="t">
+<li>Documents: <code>.pdf</code> <code>.docx</code> <code>.md</code> <code>.html</code> <code>.txt</code></li>
+<li>Its own <code>.fcard</code> files</li>
+<li>Pictures of questions and answers: <code>.png</code> <code>.jpg</code></li>
+</ul>
+<p>A message tells you how many cards were added. If the file is already there, it says how many were skipped, so you won’t get duplicates.</p>
+<p class="tip">Imported files can be messy, so open one with the pencil and tidy any entry. Files without options become question and answer cards.</p>
+</div>
+<div class="media">
+<figure><img class="phone" src="assets/create_list.jpg" width="340" height="749" alt="Create Cards screen listing supported import formats"><figcaption>The import formats are listed on the screen.</figcaption></figure>
+<figure><img class="phone" src="assets/import_done.jpg" width="340" height="749" alt="Message: Imported 1 file (20 cards)"><figcaption>“Imported 1 file (20 cards)”.</figcaption></figure><figure><img class="phone" src="assets/menu.jpg" width="340" height="756" alt="The plus menu with four import choices" loading="lazy"><figcaption>The + menu.</figcaption></figure><figure><img class="phone" src="assets/picker.jpg" width="340" height="756" alt="Blurred file picker" loading="lazy"><figcaption>Your file picker (blurred here).</figcaption></figure>
+</div>
+</section>
+
+<section class="row" id="study">
+<div>
+<h2>Study with options</h2>
+<p>Open <b>Study</b> and choose a file, or <b>All files</b>. Tap an option to answer.</p>
+<ul class="t">
+<li><span class="chip ok">✓ Correct</span> the right option turns green.</li>
+<li><span class="chip no">✕ Not quite</span> your pick turns red, and the answer and explanation appear.</li>
+<li>Tap the card to flip it. Use <b>Prev</b> and <b>Next</b> to move.</li>
+<li><b>Weak cards</b> shows only the ones you got wrong. <b>Due today</b> counts what’s left.</li>
+<li>The pencil icon at the top edits the card you’re on. The shuffle icon mixes the order, but it needs <a href="#premium">Premium</a>.</li><li>The coloured bar above the card has one box per card, so you can see where you are.</li>
+</ul>
+<p>The bar above the card shows how far you are. Green is right, red is wrong.</p>
+</div>
+<div class="media">
+<figure><img class="phone" src="assets/study_ok.jpg" width="340" height="749" alt="Correct answer highlighted green"><figcaption>Right answer in green.</figcaption></figure>
+<figure><img class="phone" src="assets/study_wrong.jpg" width="340" height="749" alt="Wrong answer with explanation shown"><figcaption>Wrong answer and the explanation.</figcaption></figure>
+</div>
+</section>
+
+<section class="row flip" id="edit"><div><h2>Fix a card while you study</h2><p>Spot a typo mid-session? Tap the <b>pencil</b> icon at the top of Study. A small editor opens with the question, the options (one per line), the answer and the explanation.</p><p>For a multiple-answer card, write the answer like <code>20 AND 23</code>. Tap <b>Save</b>, or <b>Cancel</b> to leave it as it was.</p></div><div class="media"><figure><img class="phone" src="assets/edit_card.jpg" width="340" height="756" alt="Quick editor with question, options, answer and explanation" loading="lazy"><figcaption>Quick editor in Study.</figcaption></figure></div></section>
+<section class="row" id="flip">
+<div>
+<h2>Flip cards without options</h2>
+<p>Question and answer cards show only the question. Think of your answer, then tap the card to flip it.</p>
+<p>Then tap <b>Knew it</b> or <b>Missed it</b>. Missed cards go into <b>Weak cards</b> so you can repeat them, and they feed your Progress charts.</p>
+</div>
+<div class="media">
+<figure><img class="phone" src="assets/g_flip.gif" width="300" height="661" alt="Flipping a card to see the answer, then choosing Knew it"><figcaption>Flip, then choose Knew it or Missed it.</figcaption></figure>
+<figure><img class="phone" src="assets/flip.jpg" width="340" height="749" alt="Flipped card showing answer and explanation"><figcaption>The answer side.</figcaption></figure>
+</div>
+</section>
+
+<section class="row flip" id="listen">
+<div>
+<h2>Listen instead of reading</h2>
+<p>Under the card, <b>Play</b> reads it aloud. <b>Pause</b>, <b>Resume</b> and <b>Stop</b> work as you’d expect, and <b>Replay this card</b> starts it again.</p>
+<p>Turn on <b>Auto play</b> in the Study settings (the sliders icon) and the app reads the question, then the answer, then the explanation, and moves on to the next card by itself. You choose the speech speed and pitch, and how long it waits at each step. Tap the countdown to skip a wait.</p>
+<p>Voice and language are in <b>Settings</b>. <b>Test voice</b> lets you hear your choice.</p><h3>Auto play timings</h3><ul class="t"><li><b>Starting in</b>: the wait before reading begins.</li><li><b>Answered in</b>: the wait after you answer before the explanation is read.</li><li><b>Next question in</b>: the wait before the next card.</li><li><b>Auto play continue</b>: the wait after Play, Replay, Next or Previous before auto play restarts.</li><li><b>Read the question / explanation</b>: how many times each is read (1 or more).</li></ul>
+</div>
+<div class="media"><figure><img class="phone" src="assets/autoplay.jpg" width="340" height="756" alt="Auto play timing sliders" loading="lazy"><figcaption>Auto play sliders in Settings.</figcaption></figure><figure><img class="phone" src="assets/quiz_bar.jpg" width="340" height="749" alt="Study screen with Play, Pause, Resume and Stop buttons"><figcaption>Play, Pause, Resume, Stop.</figcaption></figure></div>
+</section>
+
+<section class="row" id="progress">
+<div>
+<h2>See what to repeat</h2>
+<p><b>Progress</b> turns your answers into charts. Switch between <b>All files</b> and <b>Single file</b>.</p>
+<ul class="t">
+<li>The ring shows right, wrong, viewed and not-checked cards, plus your accuracy.</li>
+<li><b>This week</b> marks the days you studied.</li>
+<li>The 14-day chart shows how your cards change over time.</li>
+<li>Each file has its own progress bar, and a list of the cards you missed.</li><li>The circular arrow at the top right starts <b>new statistics</b>. A box asks you to confirm, then it clears the right and wrong counts and your activity for the file you picked. Your cards are kept. Answers remembered in Study are cleared too.</li>
+</ul>
+</div>
+<div class="media">
+<figure><img class="phone" src="assets/g_stats.gif" width="300" height="661" alt="Scrolling through the Progress screen"><figcaption>Scrolling through Progress.</figcaption></figure>
+<figure><img class="phone" src="assets/stats.jpg" width="340" height="749" alt="Progress ring showing 38 percent accuracy"><figcaption>Accuracy at a glance.</figcaption></figure><figure><img class="phone" src="assets/reset_stats.jpg" width="340" height="756" alt="Start new statistics confirmation box" loading="lazy"><figcaption>“Start new statistics?”</figcaption></figure>
+</div>
+</section>
+
+<section class="row flip" id="look">
+<div>
+<h2>Make it yours</h2>
+<p>Open <b>Settings</b> and tap the <b>Theme</b> box. Choose <b>Default (phone colours)</b>, <b>Calm cards</b> (day or night), <b>Coral duotone</b>, or <b>Terminal + midnight</b>. The small dots under it pick the accent colour.</p>
+<p><b>Colour blind</b> modes change the right and wrong colours. A tick or a cross always appears with the colour, so you never rely on colour alone.</p>
+</div>
+<div class="media">
+<figure><img class="phone" src="assets/theme_light.jpg" width="340" height="749" alt="Light theme"><figcaption>Light</figcaption></figure>
+<figure><img class="phone" src="assets/theme_dark.jpg" width="340" height="749" alt="Dark theme"><figcaption>Dark</figcaption></figure>
+<figure><img class="phone" src="assets/theme_coral.jpg" width="340" height="749" alt="Coral theme settings"><figcaption>Coral</figcaption></figure><figure><img class="phone" src="assets/g_settings.gif" width="260" height="578" alt="Scrolling through the Settings screen" loading="lazy"><figcaption>Scrolling through Settings.</figcaption></figure>
+</div>
+</section>
+
+<section class="row" id="premium"><div><h2>Premium</h2><p>Example. <b>Shuffle, Auto play and play </b> is a Premium feature. If you tap it without Premium, a box explains how to unlock it.</p><ul class="t"><li>Go to <b>Settings › Purchase</b> and start the <b>free week</b>, or choose <b>Monthly</b>, <b>Yearly.</b><b>Restore purchases</b> brings Premium back on a new phone.</li><li> <b></b> <b></b>When it works you’ll see <b>Premium is active</b> and “All features unlocked”. <b></b></li></ul></div><div class="media"><figure><img class="phone" src="assets/premium_shuffle.jpg" width="340" height="756" alt="Premium feature message" loading="lazy"><figcaption>Shuffle needs Premium.</figcaption></figure><figure><img class="phone" src="assets/voucher.jpg" width="340" height="756" alt="Voucher code section showing Premium is active" loading="lazy"><figcaption>Premium active with a voucher.</figcaption></figure></div></section>
+<section class="row flip" id="share">
+<div>
+<h2>Save a file or share it</h2>
+<p>On <b>Create Cards</b>, tap the save icon on a file and choose <b>Save as .fcard</b>. Pick a folder and name it. You can then back it up, send it to a friend, or import it on another phone.</p>
+<p>Files are plain and portable, so keep a copy in your cloud storage as a backup.</p>
+</div>
+<div class="media"><figure><img class="phone" src="assets/save_fcard.jpg" width="340" height="749" alt="Menu with Save as .fcard"><figcaption>Save as .fcard.</figcaption></figure></div>
+</section>
+
+<footer>FlashCard 1.4.0 user guide. Your cards and settings stay on your phone. The app asks for no permissions and sends no data anywhere. Find the Privacy policy at the bottom of Settings.</footer>
+</body>
+</html>
