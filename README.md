@@ -2,7 +2,7 @@
 
 FlashCard is an Android app for studying with flashcards. Create cards yourself or import them from files, study with multiple-choice options, listen to questions and answers read aloud, and track your progress.
 
-Everything stays on your phone. There are no accounts, no ads and no analytics. See the [privacy policy](privacy.html).
+Everything stays on your phone. There are no accounts, no ads and no analytics. See the [privacy policy](privacy.html). See the [guides](guide.html).
 
 **Get the app:** [FlashCard on Google Play](PASTE_YOUR_PLAY_STORE_LINK_HERE)
 See the guide [privacy policy](privacy.html)
