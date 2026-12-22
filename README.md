@@ -24,6 +24,7 @@ Everything stays on your phone. There are no accounts, no ads and no analytics. 
 12. [Settings](#settings)
 13. [Troubleshooting](#troubleshooting)
 14. [Contact](#contact)
+15. [Basic Guide] (#Flash Card Guide)
 
 \---
 
